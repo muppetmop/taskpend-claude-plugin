@@ -14,7 +14,7 @@
 ## Conventions
 - Skills: YAML frontmatter (`name`, `description` with "Use when..." trigger) then `# Title`, `## Workflow` (numbered, bold lead-ins), `## Rules`.
 - Rules style: additive only, search before create (no duplicates), no invented items, end with a one-line summary.
-- Tools referenced by MCP name: search_tasks, create_task, list_tasks, update_task, list_columns, set_column_value.
+- Tools referenced by MCP name: search_todos, add_todo, list_todos, update_todo, list_table_columns, set_table_cell.
 - README: setup, privacy policy (taskpend.com/privacy), support@taskpend.com.
 
 ## Gap
