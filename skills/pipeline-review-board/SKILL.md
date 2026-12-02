@@ -14,11 +14,11 @@ One container ("Pipeline Review" or the user's name for it) with:
 - Group tasks by Stage so the board reads as a kanban.
 
 ## Workflow
-1. `search_tasks` for an existing pipeline/review container; create one only if missing. **Refresh, don't duplicate**: before creating a deal task, `list_tasks` with `q` = deal name under the container — if it exists, `update_task` / `set_column_value` instead.
-2. `list_columns` with `include_inherited: true`; create only the missing columns from the set above.
-3. One task per deal via `create_task`; fill column values the user actually stated via `set_column_value` — never invent stage, dates, or amounts.
+1. `search_todos` for an existing pipeline/review container; create one only if missing. **Refresh, don't duplicate**: before creating a deal task, `list_todos` with `q` = deal name under the container — if it exists, `update_todo` / `set_table_cell` instead.
+2. `list_table_columns` with `include_inherited: true`; create only the missing columns from the set above.
+3. One task per deal via `add_todo`; fill column values the user actually stated via `set_table_cell` — never invent stage, dates, or amounts.
 4. Mark risk only from stated signals (e.g. "no touch in 3 weeks", "slipped twice") and say which signal you used.
-5. Finish with a short agenda in the container's document (`get_document` first, then `write_document` preserving existing content): stuck deals on top, then slipped dates, then commits — each line linking the deal by name.
+5. Finish with a short agenda in the container's document (`read_doc` first, then `write_doc` preserving existing content): stuck deals on top, then slipped dates, then commits — each line linking the deal by name.
 
 ## Rules
 - Every tool call carries the user's ask, in their own words, in its `request` field (one to three sentences).
