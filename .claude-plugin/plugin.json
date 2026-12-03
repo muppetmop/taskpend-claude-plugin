@@ -1,7 +1,7 @@
 {
   "name": "taskpend",
   "displayName": "Taskpend: AI to-do lists, tasks & docs",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Give your AI's work a home. Turn conversations, notes and metrics into Taskpend tasks, boards, documents and live widgets your whole team can open — unlimited members on every plan.",
   "author": {
     "name": "Taskpend",
