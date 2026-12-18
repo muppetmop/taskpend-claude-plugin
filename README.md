@@ -11,6 +11,8 @@ Give your AI's work a home. This plugin connects Claude to [Taskpend](https://ww
 
 Plus `/taskpend:capture` for one-line capture.
 
+Blog posts and their ready-to-use templates live in [`blog/`](blog/) and [`templates/`](templates/).
+
 ## Setup
 
 1. Install the plugin (or add the Taskpend connector from the directory).
