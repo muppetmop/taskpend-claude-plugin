@@ -6,6 +6,13 @@
       "date": "2026-12-18",
       "kind": "listicle_blog_post",
       "template": "weekly-planning-outline"
+    },
+    {
+      "slug": "best-ways-to-automate-tasks-with-ai-2026",
+      "title": "10 Best Ways to Automate Tasks with AI in 2026 (That Actually Save Time)",
+      "date": "2026-12-19",
+      "kind": "listicle_blog_post",
+      "template": "ai-task-automation-board"
     }
   ]
 }
