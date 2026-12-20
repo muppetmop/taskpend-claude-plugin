@@ -1,0 +1,39 @@
+{
+  "slug": "project-breakdown-tree",
+  "name": "Project Breakdown Tree",
+  "description": "Turn one big outcome into phases, deliverables and day-sized tasks.",
+  "view": "table",
+  "columns": [
+    { "name": "Status", "column_type": "status", "options": ["Todo", "In Progress", "Done"] },
+    { "name": "Owner", "column_type": "text" },
+    { "name": "Due date", "column_type": "date" },
+    { "name": "Blocked by", "column_type": "text" }
+  ],
+  "tree": [
+    {
+      "name": "Project: <outcome in one sentence>",
+      "children": [
+        { "name": "Phase 1 - Discover", "children": [
+          { "name": "Deliverable: <named thing>", "children": [ { "name": "Task: <first physical action>" } ] },
+          { "name": "Milestone: <discovery done>" }
+        ] },
+        { "name": "Phase 2 - Design", "children": [
+          { "name": "Deliverable: <named thing>", "children": [ { "name": "Task: <first physical action>" } ] },
+          { "name": "Milestone: <design approved>" }
+        ] },
+        { "name": "Phase 3 - Build", "children": [
+          { "name": "Deliverable: <named thing>", "children": [ { "name": "Task: <first physical action>" } ] },
+          { "name": "Milestone: <working version ready>" }
+        ] },
+        { "name": "Phase 4 - Launch", "children": [
+          { "name": "Deliverable: <named thing>", "children": [ { "name": "Task: <first physical action>" } ] },
+          { "name": "Milestone: <live>" }
+        ] },
+        { "name": "Phase 5 - Review", "children": [
+          { "name": "Task: Write down what worked and what to change next time" },
+          { "name": "Milestone: <retro done>" }
+        ] }
+      ]
+    }
+  ]
+}
