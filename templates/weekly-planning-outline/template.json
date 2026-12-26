@@ -1,0 +1,17 @@
+{
+  "name": "Weekly planning outline",
+  "description": "A one-container weekly plan you write as an outline, then flip to a board.",
+  "container": "Week of [date]",
+  "columns": [
+    { "name": "Status", "type": "status", "options": ["Todo", "In Progress", "Done"] },
+    { "name": "Due", "type": "date" }
+  ],
+  "tasks": [
+    { "name": "This week's 3 outcomes", "children": ["Outcome 1", "Outcome 2", "Outcome 3"] },
+    { "name": "Next actions", "children": ["Action (verb first)", "Action (verb first)", "Action (verb first)"] },
+    { "name": "Waiting for", "children": ["Who / what / chase on [date]"] },
+    { "name": "Parking lot", "children": ["Ideas that are not this week"] },
+    { "name": "Friday review", "children": ["What shipped", "What slipped and why", "Carry over to next week"] }
+  ],
+  "defaultView": "outliner"
+}

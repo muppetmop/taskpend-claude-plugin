@@ -1,0 +1,21 @@
+{
+  "name": "Priority Board",
+  "slug": "priority-board",
+  "view": "table",
+  "groupBy": "Priority",
+  "columns": [
+    { "name": "Priority", "type": "status", "options": ["Do now", "Schedule", "Delegate", "Drop"] },
+    { "name": "Impact", "type": "number" },
+    { "name": "Confidence", "type": "number" },
+    { "name": "Ease", "type": "number" },
+    { "name": "Due date", "type": "date" },
+    { "name": "Today", "type": "status", "options": ["Yes", "No"] }
+  ],
+  "tasks": [
+    { "name": "Inbox", "children": [
+      { "name": "Task A" },
+      { "name": "Task B" },
+      { "name": "Task C" }
+    ] }
+  ]
+}

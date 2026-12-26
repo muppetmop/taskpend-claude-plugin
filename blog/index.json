@@ -1,0 +1,39 @@
+{
+  "posts": [
+    {
+      "slug": "best-outliner-apps-2026",
+      "title": "10 Best Outliner Apps in 2026 (And How to Pick One)",
+      "date": "2026-12-18",
+      "kind": "listicle_blog_post",
+      "template": "weekly-planning-outline"
+    },
+    {
+      "slug": "best-ways-to-automate-tasks-with-ai-2026",
+      "title": "10 Best Ways to Automate Tasks with AI in 2026 (That Actually Save Time)",
+      "date": "2026-12-19",
+      "kind": "listicle_blog_post",
+      "template": "ai-task-automation-board"
+    },
+    {
+      "slug": "best-ways-to-break-down-a-project-into-tasks-2026",
+      "title": "10 Best Ways to Break Down a Big Project into Tasks (2026)",
+      "date": "2026-12-20",
+      "kind": "listicle_blog_post",
+      "template": "project-breakdown-tree"
+    },
+    {
+      "slug": "best-ways-to-prioritize-tasks-2026",
+      "title": "10 Best Ways to Prioritize Your Tasks (2026)",
+      "date": "2026-12-21",
+      "kind": "listicle_blog_post",
+      "template": "priority-board"
+  },
+  {
+    "slug": "best-ways-to-turn-meeting-notes-into-action-items-2026",
+    "title": "10 Best Ways to Turn Meeting Notes into Action Items (2026)",
+    "date": "2026-12-26",
+    "kind": "listicle_blog_post",
+    "template": "meeting-action-board"
+    }
+  ]
+}
