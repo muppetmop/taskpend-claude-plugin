@@ -27,6 +27,13 @@
       "date": "2026-12-21",
       "kind": "listicle_blog_post",
       "template": "priority-board"
+  },
+  {
+    "slug": "best-ways-to-turn-meeting-notes-into-action-items-2026",
+    "title": "10 Best Ways to Turn Meeting Notes into Action Items (2026)",
+    "date": "2026-12-26",
+    "kind": "listicle_blog_post",
+    "template": "meeting-action-board"
     }
   ]
 }
