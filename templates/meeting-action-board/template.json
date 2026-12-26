@@ -1,0 +1,14 @@
+{
+  "slug": "meeting-action-board",
+  "name": "Meeting Action Board",
+  "container": "Meeting Actions",
+  "view": "table",
+  "groupBy": "Status",
+  "columns": [
+    { "name": "Status", "type": "status", "options": ["To do", "In progress", "Blocked", "Done"] },
+    { "name": "Type", "type": "status", "options": ["Action", "Decision", "Open question"] },
+    { "name": "Owner", "type": "people" },
+    { "name": "Due date", "type": "date" },
+    { "name": "Meeting", "type": "text" }
+  ]
+}
