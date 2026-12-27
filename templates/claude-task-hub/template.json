@@ -1,0 +1,19 @@
+{
+  "name": "Claude Task Hub",
+  "description": "One container with an Inbox Claude fills and lists you triage.",
+  "view": "table",
+  "columns": [
+    {
+      "name": "Status",
+      "type": "status",
+      "options": ["To do", "In progress", "Waiting", "Done"]
+    }
+  ],
+  "tasks": [
+    { "name": "Inbox", "children": [{ "name": "Reply to Sam about the contract" }] },
+    { "name": "Today" },
+    { "name": "This week" },
+    { "name": "Waiting on" },
+    { "name": "Done" }
+  ]
+}

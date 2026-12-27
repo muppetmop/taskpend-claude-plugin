@@ -1,0 +1,22 @@
+{
+  "slug": "ai-task-automation-board",
+  "title": "AI Task Automation Board",
+  "view": "table",
+  "columns": [
+    { "name": "Status", "column_type": "status", "options": ["Todo", "In Progress", "Done"] }
+  ],
+  "tasks": [
+    { "title": "Inbox", "description": "AI adds here and nowhere else.", "children": [] },
+    { "title": "Review", "description": "You decide: keep, edit, or drop.", "children": [] },
+    {
+      "title": "Running",
+      "description": "Scheduled jobs and their expected outcome.",
+      "children": [
+        { "title": "Daily brief", "description": "Weekdays 07:00. Outcome: one brief document on this board." },
+        { "title": "Follow-up sweep", "description": "Fridays 16:00. Outcome: list of people I owe a nudge, with drafts." },
+        { "title": "Weekly plan draft", "description": "Sundays 18:00. Outcome: three proposed priorities for next week." }
+      ]
+    },
+    { "title": "Done", "description": "Finished work.", "children": [] }
+  ]
+}
