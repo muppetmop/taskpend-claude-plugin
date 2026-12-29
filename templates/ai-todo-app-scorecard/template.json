@@ -1,0 +1,17 @@
+{
+  "name": "AI To-Do App Scorecard",
+  "description": "Trial two or three AI to-do apps on the same real week and score them on five jobs.",
+  "view": "table",
+  "columns": [
+    { "name": "Status", "type": "status", "options": ["To do", "In progress", "Waiting", "Done"] }
+  ],
+  "tasks": [
+    { "name": "Apps on trial", "children": [{ "name": "App A: name it, set a trial end date" }, { "name": "App B: name it, set a trial end date" }, { "name": "App C (optional)" }] },
+    { "name": "Capture: does it turn notes, voice or email into tasks?", "children": [{ "name": "Run 5 real captures in each app" }, { "name": "Count the tasks you had to fix by hand" }] },
+    { "name": "Organise: does it sort and prioritise sensibly?", "children": [{ "name": "Import the same 20 open tasks into each app" }, { "name": "Note whether the order matches what you would pick" }] },
+    { "name": "Schedule: does it fit tasks around your calendar?", "children": [{ "name": "Check two-way calendar sync" }, { "name": "Note what happens when a meeting moves" }] },
+    { "name": "Assist: does it draft, summarise or break work down?", "children": [{ "name": "Ask each app to break one real project into steps" }] },
+    { "name": "Act: does it follow up or finish anything without you?", "children": [{ "name": "Note anything that closed without you touching it" }] },
+    { "name": "Decision", "children": [{ "name": "Pick the winner and write one sentence on why" }, { "name": "Cancel the other trials before they renew" }] }
+  ]
+}
